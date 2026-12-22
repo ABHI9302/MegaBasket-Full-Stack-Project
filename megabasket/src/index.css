@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+.slider {
+  position: relative;
+  width: 100%;
+  height: 3px;
+}
+.slider::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: all 0.3s linear;
+  background-color: #088178;
+}
+
+.navbar_link:hover .slider::before {
+  transform: scaleX(1);
+}
+
